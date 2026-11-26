@@ -4,22 +4,25 @@ Read this first when a session starts here, including on a different Claude acco
 
 This repo is public on GitHub. Never put private notes, client data or keys in this file.
 
-Last updated: 24 Nov 2026
+Last updated: 26 Nov 2026
 
 ## Where we are
 
-- Aleksi (PuhuScribe v3), live at meetaleksi.com. The last merged work (6 Nov) was the app icon, the intro marker fix and Aleksi's journey clip.
-- 12 Nov: the software factory is planned as a free, open source plugin.
-- Uncommitted here: `factory/progress.md` and the design drafts in `design-drafts/` (all-screens PDF, app icon, hero, end-of-stop and others).
-- The `puhuscribe-v3` folder is a second local copy that pushes to the same GitHub repo.
+- Aleksi (PuhuScribe v3), live at meetaleksi.com.
+- 26 Nov: the factory plugin project started (plan in `docs/factory-plugin-plan.md`). Step 1, the list of what carries over and what is stripped, is in `docs/factory-plugin-carryover.md`, with the owner's four decisions: its own repo, named `software-factory`, dashboard redesigned first, factory only.
+- The plugin is being built locally in `C:/Users/fumna/dev/software-factory`. Not on GitHub yet; going public needs the owner's OK.
+- This folder (`puhuscribe-v3-public`) is the copy to work in. The `puhuscribe-v3` folder has drifted hundreds of commits from GitHub.
+- Uncommitted on purpose: the design drafts in `design-drafts/`, and `factory/progress.md`, which the turn logger hook fills with lines about unrelated sessions.
 
 ## What's next
 
-- Not recorded yet. At the end of the next session, write it here.
+- Plugin: strip the manager and the five workers, add the setup step, redesign the dashboard (ask the owner what she has first; the curved belt factory mockup in the Publishing video folder may be the starting point), then test on one simple idea from an empty folder.
+- Then the hand-over to `Publishing/youtube/003-aleksi/` (the plan file says `002-aleksi`, which is out of date).
 
 ## Open questions
 
-- Which copy is the one to work in: this folder or `puhuscribe-v3`?
+- Should the turn logger hook keep writing to `factory/progress.md` in this public repo?
+- Which open source licence the plugin uses (MIT is the common choice).
 
 ## Where the detail lives
 
