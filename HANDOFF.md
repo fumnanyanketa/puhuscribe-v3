@@ -4,7 +4,7 @@ Read this first when a session starts here, including on a different Claude acco
 
 This repo is public on GitHub. Never put private notes, client data or keys in this file.
 
-Last updated: 26 Nov 2026
+Last updated: 27 Nov 2026
 
 ## Where we are
 
@@ -16,7 +16,7 @@ Last updated: 26 Nov 2026
 
 ## What's next
 
-- Plugin: strip the manager and the five workers, add the setup step, redesign the dashboard (ask the owner what she has first; the curved belt factory mockup in the Publishing video folder may be the starting point), then test on one simple idea from an empty folder.
+- Plugin: strip the manager and the five workers, add the setup step, redesign the dashboard (direction 1 picked 27 Nov; sample in `software-factory/dashboard/index.html`, waiting for the owner's OK), then test on one simple idea from an empty folder.
 - Then the hand-over to `Publishing/youtube/003-aleksi/` (the plan file says `002-aleksi`, which is out of date).
 
 ## Open questions
