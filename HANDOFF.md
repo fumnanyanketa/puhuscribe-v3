@@ -16,7 +16,7 @@ Last updated: 28 Nov 2026
 
 ## What's next
 
-- Plugin: strip the manager and the five workers, add the setup step, the dashboard is done (the live curved belt factory, 28 Nov; see `software-factory/HANDOFF.md`), then test on one simple idea from an empty folder.
+- Plugin: strip the manager and the five workers, add the setup step, the dashboard is done (the live curved belt factory) and the plugin passed a full hands off test run on a made up app, with its findings fixed (28 Nov; see `software-factory/HANDOFF.md`), then test on one simple idea from an empty folder.
 - Then the hand-over to `Publishing/youtube/003-aleksi/` (the plan file says `002-aleksi`, which is out of date).
 
 ## Open questions
