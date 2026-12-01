@@ -253,7 +253,7 @@ jobs:
           persist-credentials: false
       # Installs the Supabase CLI version pinned in package-lock.json, checked
       # against the npm registry. No npm ci: branch packages are not installed.
-      - uses: supabase/setup-cli@45a513f8c64c0bc8e0e3dfe572b5c95be85f6359 # v3.0.1
+      - uses: supabase/setup-cli@689adcfb80d947100a1eab127289b97d1fb07b13 # v3.2.0
       - name: Start a throwaway database and apply every migration
         run: supabase db start
       - name: Database security tests (pgTAP)
@@ -342,7 +342,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: supabase/setup-cli@45a513f8c64c0bc8e0e3dfe572b5c95be85f6359 # v3.0.1
+      - uses: supabase/setup-cli@689adcfb80d947100a1eab127289b97d1fb07b13 # v3.2.0
       - name: Apply new migrations to the test project
         # Applies only migrations the test project has not had yet; a second
         # run on an unchanged branch applies nothing. --include-all applies a
