@@ -1,0 +1,32 @@
+
+> puhuscribe@0.0.0 check:code
+> npm run typecheck && npm run lint && npm run format:check
+
+
+> puhuscribe@0.0.0 typecheck
+> tsc -b
+
+
+> puhuscribe@0.0.0 lint
+> eslint .
+
+
+> puhuscribe@0.0.0 format:check
+> prettier --check .
+
+Checking formatting...
+[[33mwarn[39m] design-drafts/draft-1.html
+[[33mwarn[39m] design-drafts/draft-2.html
+[[33mwarn[39m] design-drafts/draft-3.html
+[[33mwarn[39m] design-drafts/draft-4.html
+[[33mwarn[39m] design-drafts/draft-5.html
+[[33mwarn[39m] design-drafts/draft-6.html
+[[33mwarn[39m] design-drafts/draft-7-journey.html
+[[33mwarn[39m] design-drafts/numbers-question.html
+[[33mwarn[39m] design-drafts/opening-animation-1.html
+[[33mwarn[39m] design-drafts/README.md
+[[33mwarn[39m] design-drafts/road-journey.html
+[[33mwarn[39m] design-drafts/v1-screens.html
+[[33mwarn[39m] design-drafts/written-colour.html
+[[33mwarn[39m] Code style issues found in 13 files. Run Prettier with --write to fix.
+check:code exit 1

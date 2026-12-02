@@ -1,0 +1,12 @@
+Break 3: src/screens/RoadScreen.tsx
+  was: 'bubbleShown={!playing}'
+  now: 'bubbleShown'
+  test: --grep "bubble shows only once the opening animation is over"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:199:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] after "Nice to meet you" the bubble shows only once the opening animation is over
+  1) [chromium] › e2e\road-stops.spec.ts:199:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] after "Nice to meet you" the bubble shows only once the opening animation is over 
+    Error: expect(locator).toBeHidden() failed
+    Expected: hidden
+    Received: visible
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:199:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] after "Nice to meet you" the bubble shows only once the opening animation is over 

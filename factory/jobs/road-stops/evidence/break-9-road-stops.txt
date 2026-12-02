@@ -1,0 +1,12 @@
+Break 9: src/screens/RoadScreen.tsx
+  was: '    setJustMet(true)\n    if (!reducedMotion()) setPlaying(true)'
+  now: '    setJustMet(true)\n    setPlaying(true)'
+  test: --grep "the end state at once: no pop"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:499:3 › reduced motion › [road-stops 9] the end state at once: no pop, no Skip, every picture and the bubble already there
+  1) [chromium] › e2e\road-stops.spec.ts:499:3 › reduced motion › [road-stops 9] the end state at once: no pop, no Skip, every picture and the bubble already there 
+    Error: expect(received).toEqual(expected) // deep equality
+    - Expected  - 2
+    + Received  + 2
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:499:3 › reduced motion › [road-stops 9] the end state at once: no pop, no Skip, every picture and the bubble already there 

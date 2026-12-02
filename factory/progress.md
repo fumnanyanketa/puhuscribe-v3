@@ -332,3 +332,56 @@ One dated line per factory event, newest at the bottom. The /factory manager app
 - 2026-11-01T21:35 20-a1-road round 5 green (run 41341321317): review fixes in (approval fingerprint covers audio, links and speakers; voice log guard; Retry-After cap; hitaammin and en voi readings). Manager fixed 225 word note rows from the design review and wrote the last 2 notes. All 108 drafts complete. Evaluator started.
 - 2026-11-01T22:45 20-a1-road rounds 6 and 7 green (run 41346798223): actions pinned, one text per form (road files win), publisher refuses conflicts. Evaluator re-check: pass, 26 of 29; 21, 22 and 28 wait for voicing and the owner's part approvals. Summary written; waiting for the owner's approval to merge the code.
 - 2026-11-01T23:43 Owner approved merging 20-a1-road ('Approve, merge (Recommended)'). Merged (8907eda); merge run 41352123742 green after one WebKit timing flake in design-sample [design 12] was rerun (same test green on the branch; the page uses no database). Nothing published. Voicing part 1 next.
+- 2026-11-12 07:26 UTC (turn): OK, I won't touch anything.
+- 2026-11-19 11:43 UTC (turn): C: now has 54.1 GB free, up from 4.6 GB.
+- 2026-11-19 11:46 UTC (turn): I've opened File Explorer with the Phone Down video selected.
+- 2026-11-22 11:45 UTC (turn): The cleanup step is set up, committed and pushed (commit c21ecc5 in your private mind-reset-protocol repo).
+- 2026-11-22 12:01 UTC (turn): Video 5 now renders to your H: drive.
+- 2026-11-24 12:42 UTC (turn): Notes updated.
+- 2026-11-24 12:44 UTC (turn): Temp cleanup is done: it freed 17.2 GB and left all 4,055 image and video files where they were.
+- 2026-11-24 12:45 UTC (turn): C: now has 47.6 GB free, up from 6.5 GB.
+- 2026-11-24 14:57 UTC (turn): Nothing heavy is running right now.
+- 2026-11-26 09:02 UTC (turn): Yes, there's a plan, and it's in two places.
+- 2026-11-26 09:10 UTC (turn): I've taken stock of the factory files.
+- 2026-11-26 09:13 UTC (turn): The plugin project has started.
+- 2026-11-26 09:36 UTC (turn): The manager and the five workers are now general and work for any project, with nothing about Aleksi left in them.
+- 2026-11-26 11:49 UTC (turn): I've built the setup step and committed it in the local software-factory repo.
+- 2026-11-27 13:20 UTC (turn): Here's your progress page for the whole video project: https://claude.ai/artifact/BLNypXrKUQe8VxetNrLGBw.
+- 2026-11-27 13:24 UTC (turn): The builder's stop check is built and tested, and it's committed in the software-factory repo.
+- 2026-11-27 13:30 UTC (turn): No, we don't have any dashboard references yet.
+- 2026-11-27 13:40 UTC (turn): We didn't have any dashboard references, so I gathered 13 new ones.
+- 2026-11-27 14:55 UTC (turn): I've built one sample of the dashboard in direction 1.
+- 2026-11-27 14:59 UTC (turn): I misread what "redesign the dashboard" meant.
+- 2026-11-27 15:05 UTC (turn): The dashboard is on hold.
+- 2026-11-27 15:07 UTC (turn): No, I'm not running anything in the background now.
+- 2026-11-28 09:50 UTC (turn): I've built the live curved belt sample from your approved picture.
+- 2026-11-28 10:16 UTC (turn): The dashboard now reads your real factory files.
+- 2026-11-28 11:00 UTC (turn): To switch to your plan, type this in the Claude that's open in your [terminal](terminal/0): /login When it asks how to sign in, choose your Claude account (subscription), not the API key or Console op
+- 2026-11-28 11:03 UTC (turn): Recording: yes, from now on, and it's caught up.
+- 2026-11-28 11:06 UTC (turn): The setup step is still running in the background.
+- 2026-11-28 11:08 UTC (turn): The board server is still up.
+- 2026-11-28 11:10 UTC (turn): The scene log is pushed.
+- 2026-11-28 11:44 UTC (turn): Scene 15 is logged and pushed.
+- 2026-11-28 11:57 UTC (turn): The findings are saved in the plugin's handoff.
+- 2026-11-28 12:33 UTC (turn): That's the real app screen the factory built.
+- 2026-11-28 12:46 UTC (turn): Scenes 16 and 17 are logged.
+- 2026-11-28 12:53 UTC (turn): The custom tip is being built in the background, and the new findings are recorded.
+- 2026-11-28 13:38 UTC (turn): The rework is running.
+- 2026-11-28 13:49 UTC (turn): I'm running the plugin's real test by myself: the factory builds a small app from an empty folder, and I play the owner.
+- 2026-11-28 14:06 UTC (turn): Scene 18 is logged.
+- 2026-11-28 14:18 UTC (turn): The last feature is being built in the background.
+- 2026-11-28 14:46 UTC (turn): Three of the four features are finished.
+- 2026-11-28 15:07 UTC (turn): Scene 19 is logged and pushed.
+- 2026-11-28 15:08 UTC (turn): The video is still about the factory building Aleksi.
+- 2026-11-28 15:08 UTC (turn): I'll let it finish and report when the last feature is done.
+- 2026-11-28 15:16 UTC (turn): There are no video animations yet, only pictures that move in a web page.
+- 2026-11-28 15:17 UTC (turn): No, I wasn't aware of it.
+- 2026-11-28 15:28 UTC (turn): The last feature is merging, and two more findings are recorded: a test server left running, and one hand-typed time on the board.
+- 2026-11-28 15:33 UTC (turn): The plugin test is finished and it passed: starting from an empty folder, the plugin built a working bill-splitter app in about five hours.
+- 2026-11-29 18:26 UTC (turn): Still counting the last two folders.
+- 2026-11-29 18:36 UTC (turn): C: now has 36.1 GB free, up from 5.6 GB.
+- 2026-11-29 20:43 UTC (turn): The README is written.
+- 2026-12-01 12:21 UTC (turn): Checking the drive now.
+- 2026-12-01 12:33 UTC (turn): Waiting for the Temp cleanup to finish.
+- 2026-12-01 12:34 UTC (turn): The download explains it: it filled C: while I was clearing space.
+- 2026-12-01 12:41 UTC (turn): The 40-day challenge media is gone from C:, and C: now has 42.8 GB free with your download still running.

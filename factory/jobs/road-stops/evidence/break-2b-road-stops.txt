@@ -1,0 +1,12 @@
+Break 2b: src/road/RoadStart.module.css
+  was: '  min-height: var(--button-height-large);'
+  now: '  min-height: var(--tap-min);'
+  test: --grep "the road shows no card, only one Start: a visitor"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor
+  1) [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor 
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+    Expected: >= 54
+    Received:    44
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor 

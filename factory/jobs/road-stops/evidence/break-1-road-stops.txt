@@ -1,0 +1,12 @@
+Break 1: src/screens/RoadScreen.tsx
+  was: 'pictures={!pins || pinPictures}'
+  now: 'pictures={false}'
+  test: --grep "every sign on the day one road shows its own"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:84:3 › the clean road › [road-stops 1] every sign on the day one road shows its own stop’s picture, loaded, just above its board
+  1) [chromium] › e2e\road-stops.spec.ts:84:3 › the clean road › [road-stops 1] every sign on the day one road shows its own stop’s picture, loaded, just above its board 
+    Error: stop 1
+    Expected: "/stops/01.svg"
+    Received: null
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:84:3 › the clean road › [road-stops 1] every sign on the day one road shows its own stop’s picture, loaded, just above its board 

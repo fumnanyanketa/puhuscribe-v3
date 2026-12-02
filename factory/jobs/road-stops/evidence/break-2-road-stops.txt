@@ -1,0 +1,12 @@
+Break 2: src/screens/RoadScreen.tsx
+  was: 'note={startNote(view.card)}'
+  now: "note={startNote(view.card) ?? 'Stop 1 · 4 short lessons'}"
+  test: --grep "the road shows no card, only one Start: a visitor"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor
+  1) [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor 
+    Error: Stop 1 ·
+    Expected substring: not "Stop 1 ·"
+    Received string:        "Your road to A1
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor 

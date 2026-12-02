@@ -1,0 +1,288 @@
+Running 208 tests using 4 workers
+[1/208] [chromium] › e2e\intro-visit.spec.ts:67:1 › [intro-visit 1] after "Nice to meet you", going into a lesson and back opens the road, not the intro
+[2/208] [chromium] › e2e\front-door.spec.ts:23:1 › [session 1] [redesign 10] [redesign 15] [road-stops 6] the road shows Start, its stop screen the guest line, and neither makes an account @smoke
+[3/208] [chromium] › e2e\aleksi-intro.spec.ts:57:1 › [aleksi-intro 2] a new visitor meets Aleksi first: photo, name, greeting, one line and the button
+[4/208] [chromium] › e2e\account-pages.spec.ts:65:1 › [accounts 1] [road-stops 8] the road keeps the account button, which leads a visitor to sign in; the stop screen has the privacy notice link; neither makes anything
+[chromium] › e2e\front-door.spec.ts:23:1 › [session 1] [redesign 10] [redesign 15] [road-stops 6] the road shows Start, its stop screen the guest line, and neither makes an account @smoke
+API timing | chromium | GET /api/road | 200 | 14 ms | [session 1] [redesign 10] [redesign 15] [road-stops 6] the road shows Start, its stop screen the guest line, and neither makes an account
+API timing | chromium | GET /api/today | 200 | 50 ms | [session 1] [redesign 10] [redesign 15] [road-stops 6] the road shows Start, its stop screen the guest line, and neither makes an account
+[chromium] › e2e\account-pages.spec.ts:65:1 › [accounts 1] [road-stops 8] the road keeps the account button, which leads a visitor to sign in; the stop screen has the privacy notice link; neither makes anything
+API timing | chromium | GET /api/road | 200 | 52 ms | [accounts 1] [road-stops 8] the road keeps the account button, which leads a visitor to sign in; the stop screen has the privacy notice link; neither makes anything
+API timing | chromium | GET /api/today | 200 | 57 ms | [accounts 1] [road-stops 8] the road keeps the account button, which leads a visitor to sign in; the stop screen has the privacy notice link; neither makes anything
+API timing | chromium | GET /api/me | 200 | 54 ms | [accounts 1] [road-stops 8] the road keeps the account button, which leads a visitor to sign in; the stop screen has the privacy notice link; neither makes anything
+API timing | chromium | GET /api/me | 200 | 32 ms | [accounts 1] [road-stops 8] the road keeps the account button, which leads a visitor to sign in; the stop screen has the privacy notice link; neither makes anything
+[chromium] › e2e\front-door.spec.ts:23:1 › [session 1] [redesign 10] [redesign 15] [road-stops 6] the road shows Start, its stop screen the guest line, and neither makes an account @smoke
+API timing | chromium | GET /api/road | 200 | 96 ms | [session 1] [redesign 10] [redesign 15] [road-stops 6] the road shows Start, its stop screen the guest line, and neither makes an account
+API timing | chromium | GET /api/today | 200 | 98 ms | [session 1] [redesign 10] [redesign 15] [road-stops 6] the road shows Start, its stop screen the guest line, and neither makes an account
+[5/208] [chromium] › e2e\account-pages.spec.ts:92:1 › [accounts 16] the privacy notice loads without an account, makes no /api call, and has every section @smoke
+[chromium] › e2e\account-pages.spec.ts:92:1 › [accounts 16] the privacy notice loads without an account, makes no /api call, and has every section @smoke
+API timing | chromium | GET /api/voice | 401 | 30 ms | [accounts 16] the privacy notice loads without an account, makes no /api call, and has every section
+[6/208] [chromium] › e2e\intro-visit.spec.ts:90:1 › [intro-visit 2] a fresh open (a new tab, no marker) meets Aleksi again
+[7/208] [chromium] › e2e\aleksi-intro.spec.ts:82:1 › [aleksi-intro 3] the greeting tries once to play when the screen opens, and only once
+[8/208] [chromium] › e2e\front-door.spec.ts:47:1 › [smoke 2] [smoke 6] [session 3] every request the road makes goes to its own address, never to Supabase @smoke
+[chromium] › e2e\front-door.spec.ts:47:1 › [smoke 2] [smoke 6] [session 3] every request the road makes goes to its own address, never to Supabase @smoke
+API timing | chromium | GET /api/road | 200 | 22 ms | [smoke 2] [smoke 6] [session 3] every request the road makes goes to its own address, never to Supabase
+API timing | chromium | GET /api/today | 200 | 26 ms | [smoke 2] [smoke 6] [session 3] every request the road makes goes to its own address, never to Supabase
+[9/208] [chromium] › e2e\account-pages.spec.ts:126:1 › [accounts 16] the privacy notice names who is responsible, with a mailto link that fits at 320 px
+[chromium] › e2e\account-pages.spec.ts:126:1 › [accounts 16] the privacy notice names who is responsible, with a mailto link that fits at 320 px
+API timing | chromium | GET /api/voice | 401 | 33 ms | [accounts 16] the privacy notice names who is responsible, with a mailto link that fits at 320 px
+[10/208] [chromium] › e2e\front-door.spec.ts:70:1 › [smoke 1] [design 19] loads only its own stylesheet and font files, from its own address, and no image or media files but Aleksi’s portrait and greeting and the stop pictures
+[11/208] [chromium] › e2e\account-pages.spec.ts:142:1 › [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+[chromium] › e2e\front-door.spec.ts:70:1 › [smoke 1] [design 19] loads only its own stylesheet and font files, from its own address, and no image or media files but Aleksi’s portrait and greeting and the stop pictures
+API timing | chromium | GET /api/road | 200 | 19 ms | [smoke 1] [design 19] loads only its own stylesheet and font files, from its own address, and no image or media files but Aleksi’s portrait and greeting and the stop pictures
+API timing | chromium | GET /api/today | 200 | 33 ms | [smoke 1] [design 19] loads only its own stylesheet and font files, from its own address, and no image or media files but Aleksi’s portrait and greeting and the stop pictures
+[12/208] [chromium] › e2e\intro-visit.spec.ts:103:1 › [intro-visit 3] 60 minutes or more without use brings the intro back; under 60 minutes the road opens
+[chromium] › e2e\account-pages.spec.ts:142:1 › [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+API timing | chromium | GET /api/road | 200 | 13 ms | [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+API timing | chromium | GET /api/today | 200 | 22 ms | [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+[13/208] [chromium] › e2e\aleksi-intro.spec.ts:97:1 › [aleksi-intro 3] when the browser blocks the try, nothing breaks and the play button plays it
+API timing | chromium | GET /api/voice | 401 | 39 ms | [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+API timing | chromium | GET /api/me | 200 | 25 ms | [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+API timing | chromium | GET /api/voice | 401 | 36 ms | [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+API timing | chromium | GET /api/me | 200 | 21 ms | [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+API timing | chromium | GET /api/voice | 401 | 31 ms | [accounts 16] the privacy notice is linked from the front door, the account page and the email screen
+[14/208] [chromium] › e2e\aleksi-intro.spec.ts:113:1 › [intro-rule 3] [intro-visit 1] [intro-visit 2] a new visitor meets Aleksi again in a new tab, not after a reload: the phone keeps no "met" flag
+[15/208] [chromium] › e2e\intro-visit.spec.ts:154:3 › [intro-visit 5] when sessionStorage reaching it throws, the intro shows, the road and the lesson work, and nothing throws
+[16/208] [chromium] › e2e\account-pages.spec.ts:157:1 › [accounts 2] with no account on this device the account page says so and offers sign in only @smoke
+[17/208] [chromium] › e2e\front-door.spec.ts:109:1 › [session 22] the road fits 320 px and 200 percent text without sideways scrolling
+[chromium] › e2e\account-pages.spec.ts:157:1 › [accounts 2] with no account on this device the account page says so and offers sign in only @smoke
+API timing | chromium | GET /api/me | 200 | 64 ms | [accounts 2] with no account on this device the account page says so and offers sign in only
+[chromium] › e2e\front-door.spec.ts:109:1 › [session 22] the road fits 320 px and 200 percent text without sideways scrolling
+API timing | chromium | GET /api/road | 200 | 81 ms | [session 22] the road fits 320 px and 200 percent text without sideways scrolling
+[chromium] › e2e\account-pages.spec.ts:157:1 › [accounts 2] with no account on this device the account page says so and offers sign in only @smoke
+API timing | chromium | GET /api/me | 200 | 29 ms | [accounts 2] with no account on this device the account page says so and offers sign in only
+[chromium] › e2e\front-door.spec.ts:109:1 › [session 22] the road fits 320 px and 200 percent text without sideways scrolling
+API timing | chromium | GET /api/today | 200 | 203 ms | [session 22] the road fits 320 px and 200 percent text without sideways scrolling
+[18/208] [chromium] › e2e\account-pages.spec.ts:174:1 › [accounts 4] [accounts 10] the sign in email screen: one email field, the text, and a gentle line for a bad address with no request @smoke
+[chromium] › e2e\account-pages.spec.ts:174:1 › [accounts 4] [accounts 10] the sign in email screen: one email field, the text, and a gentle line for a bad address with no request @smoke
+API timing | chromium | GET /api/me | 200 | 34 ms | [accounts 4] [accounts 10] the sign in email screen: one email field, the text, and a gentle line for a bad address with no request
+[19/208] [chromium] › e2e\intro-visit.spec.ts:154:3 › [intro-visit 5] when sessionStorage every call throws, the intro shows, the road and the lesson work, and nothing throws
+[20/208] [chromium] › e2e\front-door.spec.ts:123:1 › [session 6] [session 18] /session without a sign in goes back to the front door and makes nothing
+[21/208] [chromium] › e2e\aleksi-intro.spec.ts:162:3 › [intro-stop 1] [intro-visit 1] [intro-visit 2] a guest with nothing done meets Aleksi at the start of each visit
+[chromium] › e2e\front-door.spec.ts:123:1 › [session 6] [session 18] /session without a sign in goes back to the front door and makes nothing
+API timing | chromium | POST /api/sessions/today | 401 | 51 ms | [session 6] [session 18] /session without a sign in goes back to the front door and makes nothing
+[22/208] [chromium] › e2e\account-pages.spec.ts:201:1 › [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+API timing | chromium | GET /api/road | 200 | 35 ms | [session 6] [session 18] /session without a sign in goes back to the front door and makes nothing
+API timing | chromium | GET /api/today | 200 | 77 ms | [session 6] [session 18] /session without a sign in goes back to the front door and makes nothing
+[23/208] [chromium] › e2e\front-door.spec.ts:134:3 › the API from outside the page › [session 21] unknown /api paths and the retired /api/visits answer 404
+[chromium] › e2e\account-pages.spec.ts:201:1 › [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+API timing | chromium | GET /api/voice | 401 | 23 ms | [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+[24/208] [chromium] › e2e\front-door.spec.ts:141:3 › the API from outside the page › [session 5] GET routes change nothing and the guest route refuses GET
+[25/208] [chromium] › e2e\redesign-pages.spec.ts:105:3 › the account page › [redesign 34] a guest sees the avatar, the journey, the add note and four settings rows, and no Sign out @smoke
+[26/208] [chromium] › e2e\front-door.spec.ts:148:3 › the API from outside the page › [session 5] another site cannot start a guest account
+[27/208] [chromium] › e2e\aleksi-intro.spec.ts:162:3 › [intro-stop 1] [intro-visit 1] [intro-visit 2] a guest who finished stop 1 meets Aleksi at the start of each visit
+API timing | chromium | GET /api/me | 200 | 35 ms | [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+[28/208] [chromium] › e2e\front-door.spec.ts:167:3 › older browsers › [smoke 3] the front door still works on a browser without AbortSignal.timeout
+[chromium] › e2e\front-door.spec.ts:167:3 › older browsers › [smoke 3] the front door still works on a browser without AbortSignal.timeout
+API timing | chromium | GET /api/road | 200 | 14 ms | [smoke 3] the front door still works on a browser without AbortSignal.timeout
+API timing | chromium | GET /api/today | 200 | 26 ms | [smoke 3] the front door still works on a browser without AbortSignal.timeout
+[29/208] [chromium] › e2e\redesign-pages.spec.ts:135:3 › the account page › [redesign 34] an email account sees its address, "Saved to your email", Sign out and Delete, and no add note
+[chromium] › e2e\account-pages.spec.ts:201:1 › [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+API timing | chromium | GET /api/me | 200 | 40 ms | [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+[30/208] [chromium] › e2e\front-door.spec.ts:178:3 › older browsers › [smoke 3] without AbortSignal.timeout, a Start that gets no answer ends in the problem message after 10 seconds
+[31/208] [chromium] › e2e\redesign-pages.spec.ts:150:3 › the account page › [redesign 34] with no account it says so and offers "Sign in with your email"
+[chromium] › e2e\front-door.spec.ts:178:3 › older browsers › [smoke 3] without AbortSignal.timeout, a Start that gets no answer ends in the problem message after 10 seconds
+API timing | chromium | GET /api/road | 200 | 7 ms | [smoke 3] without AbortSignal.timeout, a Start that gets no answer ends in the problem message after 10 seconds
+API timing | chromium | GET /api/today | 200 | 22 ms | [smoke 3] without AbortSignal.timeout, a Start that gets no answer ends in the problem message after 10 seconds
+[chromium] › e2e\account-pages.spec.ts:201:1 › [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+API timing | chromium | GET /api/road | 200 | 9 ms | [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+API timing | chromium | GET /api/today | 200 | 21 ms | [accounts 27] the privacy notice, the account page and the sign in screen fit 320 px and 200 percent text, with 44 px controls
+[chromium] › e2e\front-door.spec.ts:178:3 › older browsers › [smoke 3] without AbortSignal.timeout, a Start that gets no answer ends in the problem message after 10 seconds
+API timing | chromium | POST /api/guest | failed | -1 ms | [smoke 3] without AbortSignal.timeout, a Start that gets no answer ends in the problem message after 10 seconds
+[32/208] [chromium] › e2e\aleksi-intro.spec.ts:162:3 › [intro-stop 1] [intro-visit 1] [intro-visit 2] an email account with one lesson done and the stop not finished meets Aleksi at the start of each visit
+[33/208] [chromium] › e2e\redesign-pages.spec.ts:158:3 › the account page › [redesign 37] "Download my data" gives the file, then shows "Your file is ready" in place with a Download button
+[34/208] [chromium] › e2e\redesign-road.spec.ts:40:3 › the home screen is the road › [redesign 10] shows one hidden h1 "Your road to A1" and none of the old front door @smoke
+[35/208] [chromium] › e2e\account-pages.spec.ts:211:1 › [accounts 27] the sign in screen works with the keyboard alone
+[36/208] [chromium] › e2e\redesign-pages.spec.ts:195:3 › the email screens › [redesign 35] Create your account: one field, one button, and the protected sentences in full
+[37/208] [chromium] › e2e\aleksi-intro.spec.ts:162:3 › [intro-stop 1] [intro-visit 1] [intro-visit 2] an email account with three of four lessons done meets Aleksi at the start of each visit
+[chromium] › e2e\account-pages.spec.ts:211:1 › [accounts 27] the sign in screen works with the keyboard alone
+API timing | chromium | GET /api/road | 200 | 10 ms | [accounts 27] the sign in screen works with the keyboard alone
+API timing | chromium | GET /api/today | 200 | 29 ms | [accounts 27] the sign in screen works with the keyboard alone
+[38/208] [chromium] › e2e\redesign-road.spec.ts:64:3 › the home screen is the road › [redesign 11] shows the sprout mark and a loading sentence while the road loads
+API timing | chromium | GET /api/me | 200 | 25 ms | [accounts 27] the sign in screen works with the keyboard alone
+API timing | chromium | GET /api/me | 200 | 21 ms | [accounts 27] the sign in screen works with the keyboard alone
+[39/208] [chromium] › e2e\redesign-pages.spec.ts:219:3 › the email screens › [redesign 35] the code is one field for a screen reader, with a box for each digit, and a pasted code fills them
+[40/208] [chromium] › e2e\account-pages.spec.ts:229:3 › [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+[chromium] › e2e\account-pages.spec.ts:229:3 › [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+API timing | chromium | GET /api/road | 200 | 15 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+API timing | chromium | GET /api/today | 200 | 37 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+[41/208] [chromium] › e2e\redesign-pages.spec.ts:238:3 › the email screens › [redesign 35] Sign in: the guest warning in full when this device has a guest, and "Start as a guest instead" @smoke
+[42/208] [chromium] › e2e\aleksi-intro.spec.ts:162:3 › [intro-stop 1] [intro-visit 1] [intro-visit 2] a guest whose sign in ended meets Aleksi at the start of each visit
+[43/208] [chromium] › e2e\redesign-road.spec.ts:74:3 › the home screen is the road › [redesign 12] draws the three fell labels as real text, with B2 alone, and no YKI
+[44/208] [chromium] › e2e\redesign-pages.spec.ts:275:3 › the email screens › [redesign 35] [redesign 43] Create your account: the drawn field with "Your email", the protected sentences small under it, Send code at the bottom
+API timing | chromium | GET /api/voice | 401 | 19 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+[45/208] [chromium] › e2e\aleksi-intro.spec.ts:162:3 › [intro-stop 1] [intro-visit 1] [intro-visit 2] an email account whose sign in ended meets Aleksi at the start of each visit
+[46/208] [chromium] › e2e\redesign-road.spec.ts:84:3 › the home screen is the road › [redesign 12] the mint travelled road runs from the bottom of the road up to the "you" marker at stop 3, and is not drawn on day one
+[47/208] [chromium] › e2e\redesign-pages.spec.ts:301:3 › the email screens › [redesign 35] Enter the code: "Sent to", the waiting link counts down, Confirm waits for six digits, and the arrow goes back to the email
+API timing | chromium | GET /api/me | 200 | 50 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+[48/208] [chromium] › e2e\aleksi-intro.spec.ts:182:1 › [intro-stop 1] [intro-stop 4] an email account that did one lesson and left meets Aleksi again, then the road opens at their own place
+[49/208] [chromium] › e2e\redesign-road.spec.ts:105:3 › the home screen is the road › [redesign 13] five signs in one ordered list, each read like "Stop 3, At the grocery store, current" @smoke
+[50/208] [chromium] › e2e\redesign-pages.spec.ts:339:3 › Voice settings › [redesign 36] two drawn cards, the short keep line, and "My recordings" and its delete button only when there are kept recordings
+[51/208] [chromium] › e2e\aleksi-intro.spec.ts:201:3 › the road opens with its animation › [aleksi-intro 4] [intro-rule 3] [intro-rule 4] [intro-visit 1] "Nice to meet you" opens the road with its animation, keeps only the visit time, and Start goes straight to the lesson
+API timing | chromium | GET /api/me | 200 | 63 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+[52/208] [chromium] › e2e\redesign-road.spec.ts:128:3 › the home screen is the road › [redesign 13] a stop name is rendered as text, never as markup
+[53/208] [chromium] › e2e\aleksi-intro.spec.ts:226:3 › the road opens with its animation › [intro-stop 1] [intro-stop 4] [intro-visit 4] an email account that finished stop 1 never sees the intro: the road opens at their place with its animation
+API timing | chromium | GET /api/me | 200 | 35 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, light
+[54/208] [chromium] › e2e\redesign-pages.spec.ts:370:3 › Voice settings › [redesign 36] two real switches, one press changes each, and "Keep my recordings" waits for the first
+[55/208] [chromium] › e2e\redesign-road.spec.ts:173:3 › the home screen is the road › [redesign 14] the top holds the progress bar and the account button, with the letter of the email
+[56/208] [chromium] › e2e\aleksi-intro.spec.ts:249:1 › [intro-rule 3] the old "met Aleksi" flag is cleared from the phone and no longer skips the intro
+[57/208] [chromium] › e2e\redesign-pages.spec.ts:385:3 › Voice settings › [redesign 36] [redesign 29] the Keep switch says what keeping means before the press, in the sentence the consent version covers
+[58/208] [chromium] › e2e\account-pages.spec.ts:229:3 › [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+[59/208] [chromium] › e2e\aleksi-intro.spec.ts:263:1 › [aleksi-intro 4] the answers of the old first-open questions are cleared from the phone
+[60/208] [chromium] › e2e\redesign-road.spec.ts:192:3 › the home screen is the road › [redesign 14] [redesign 6] a progress piece not reached is solid pale white with no outline, and a reached one is solid mint
+[chromium] › e2e\account-pages.spec.ts:229:3 › [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+API timing | chromium | GET /api/road | 200 | 14 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+API timing | chromium | GET /api/today | 200 | 45 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+[61/208] [chromium] › e2e\redesign-pages.spec.ts:408:3 › Voice settings › [redesign 47] a tap on the Speaking feedback switch opens the consent sheet, and Not now, Escape and the dimmed page give focus back to the switch
+[62/208] [chromium] › e2e\aleksi-intro.spec.ts:281:3 › narrow and large text › [aleksi-intro 2] at 320 px wide nothing runs sideways and every word stays reachable
+[63/208] [chromium] › e2e\redesign-road.spec.ts:213:3 › the home screen is the road › [redesign 14] a guest has a G, a visitor has a person mark and no call to GET /api/me, and a failure falls back to the mark
+[64/208] [chromium] › e2e\aleksi-intro.spec.ts:293:3 › narrow and large text › [aleksi-intro 2] with text at 200 percent every word and the button stay on the page
+[65/208] [chromium] › e2e\redesign-pages.spec.ts:428:3 › Voice settings › [redesign 36] turning speaking feedback on shows the consent sheet; nothing is sent until "Turn on"
+API timing | chromium | GET /api/voice | 401 | 42 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+[66/208] [chromium] › e2e\aleksi-intro.spec.ts:310:1 › [aleksi-intro 1] every landing button says "Meet Aleksi" and opens the app
+[67/208] [chromium] › e2e\redesign-pages.spec.ts:446:3 › delete, feedback and the privacy notice › [redesign 38] the delete page: the title, the warning in full, and nothing deleted before the second press
+[68/208] [chromium] › e2e\redesign-road.spec.ts:232:3 › the home screen is the road › [redesign 15] [road-stops 2] day one: one Start, and its stop screen names the stop with the guest line in full and the privacy link @smoke
+[69/208] [chromium] › e2e\road-sign-overflow.spec.ts:108:3 › road signs at 320 and 375 px with text at 200 percent › [redesign 13] the longest published stop name is read from the road stops migration
+[70/208] [chromium] › e2e\road-sign-overflow.spec.ts:116:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 320 px, text grown to 200 percent: no sign stands past the screen edge in any frame, longest real name as the current sign
+API timing | chromium | GET /api/me | 200 | 70 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+[71/208] [chromium] › e2e\redesign-pages.spec.ts:466:3 › delete, feedback and the privacy notice › [redesign 38] "Keep my account" goes back without deleting
+[72/208] [chromium] › e2e\redesign-road.spec.ts:249:3 › the home screen is the road › [redesign 15] [road-stops 7] start or continue: one Start, straight into the lesson part way through a stop
+[73/208] [chromium] › e2e\redesign-pages.spec.ts:474:3 › delete, feedback and the privacy notice › [redesign 39] the privacy notice has the readable first layer, the owner’s sentence, and the whole notice behind one control, and it calls no /api route @smoke
+API timing | chromium | GET /api/me | 200 | 40 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+[74/208] [chromium] › e2e\redesign-pages.spec.ts:514:3 › delete, feedback and the privacy notice › [redesign 29] [redesign 39] "How it works" opens the privacy page at its voice section, with the Keep sentence and the country
+[75/208] [chromium] › e2e\road-sign-overflow.spec.ts:130:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 320 px, text at 200 percent from the start: no sign stands past the screen edge in any frame, longest real name as the current sign
+API timing | chromium | GET /api/me | 200 | 32 ms | [accounts 27] axe finds no WCAG A or AA problem on the pages with no account, dark
+[76/208] [chromium] › e2e\redesign-road.spec.ts:265:3 › the home screen is the road › [redesign 15] review only: one Start, straight into the review
+[77/208] [chromium] › e2e\redesign-pages.spec.ts:536:3 › delete, feedback and the privacy notice › [redesign 39] the title is in the page, the section headings are mint as drawn, and the voice details sit behind one tap
+[78/208] [chromium] › e2e\account-pages.spec.ts:247:3 › the API from outside the page › [accounts 26] every new route that changes something refuses another site, a form post and GET, with no CORS header and no cookie
+[79/208] [chromium] › e2e\redesign-road.spec.ts:276:3 › the home screen is the road › [redesign 15] done for today: the evening sky, no button; stop finished: the next sign lit, and Start opens it
+[80/208] [chromium] › e2e\redesign-pages.spec.ts:557:3 › delete, feedback and the privacy notice › [redesign 39] with no account the voice section says "in the EU" and names no country
+[81/208] [chromium] › e2e\road-sign-overflow.spec.ts:116:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 320 px, text grown to 200 percent: no sign stands past the screen edge in any frame, longest real name as the upcoming sign
+[82/208] [chromium] › e2e\account-pages.spec.ts:272:3 › the API from outside the page › [accounts 3] GET /api/me with no sign in answers kind none, and the export needs a sign in @smoke
+[83/208] [chromium] › e2e\road-stops-debug.spec.ts:10:1 › debug 375
+[84/208] [chromium] › e2e\redesign-pages.spec.ts:567:3 › delete, feedback and the privacy notice › [redesign 40] Send feedback: the title, "What should we know?", the protected line, and one message per press
+[85/208] [chromium] › e2e\redesign-road.spec.ts:297:3 › the home screen is the road › [redesign 15] the existing messages show as one plain line
+[86/208] [chromium] › e2e\redesign-pages.spec.ts:605:3 › errors and offline › [redesign 41] "No connection" on the road says the progress is safe; Try again reloads
+[87/208] [chromium] › e2e\redesign-pages.spec.ts:615:3 › errors and offline › [redesign 41] inside a lesson the failure keeps its words and does not say the progress is safe
+[88/208] [chromium] › e2e\road-sign-overflow.spec.ts:130:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 320 px, text at 200 percent from the start: no sign stands past the screen edge in any frame, longest real name as the upcoming sign
+[89/208] [chromium] › e2e\redesign-road.spec.ts:312:3 › the home screen is the road › [redesign 16] loading the road creates nothing: no call to /api/guest before Start is pressed @smoke
+[90/208] [chromium] › e2e\road-stops-look.spec.ts:9:1 › look: visitor road with bubble, stop screen 1
+[91/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] account, guest: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[92/208] [chromium] › e2e\road-sign-overflow.spec.ts:116:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 320 px, text grown to 200 percent: no sign stands past the screen edge in any frame, longest real name as the done sign
+[93/208] [chromium] › e2e\road-stops-look.spec.ts:20:1 › look: returning learner, stop 25
+[94/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] account, email: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[95/208] [chromium] › e2e\redesign-road.spec.ts:336:3 › the home screen is the road › [redesign 19] when the road cannot be read the page says "No connection", and no sign or stop is invented
+[96/208] [chromium] › e2e\redesign-road.spec.ts:351:3 › the opening animation › [redesign 17] [redesign 18] plays for a visitor in about 4.5 seconds, with Skip first, and ends on stop 1
+[97/208] [chromium] › e2e\road-stops-look.spec.ts:36:1 › look: 200 percent text
+[98/208] [chromium] › e2e\road-sign-overflow.spec.ts:130:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 320 px, text at 200 percent from the start: no sign stands past the screen edge in any frame, longest real name as the done sign
+[99/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] create your account: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[100/208] [chromium] › e2e\road-stops.spec.ts:84:3 › the clean road › [road-stops 1] every sign on the day one road shows its own stop’s picture, loaded, just above its board
+[101/208] [chromium] › e2e\redesign-road.spec.ts:378:3 › the opening animation › [redesign 18] Skip ends every animation within 300 ms and moves focus to Start
+[102/208] [chromium] › e2e\road-sign-overflow.spec.ts:116:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 375 px, text grown to 200 percent: no sign stands past the screen edge in any frame, longest real name as the current sign
+[103/208] [chromium] › e2e\road-stops.spec.ts:100:3 › the clean road › [road-stops 1] further along, every sign shows its own picture too
+[104/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] sign in: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[105/208] [chromium] › e2e\redesign-road.spec.ts:387:3 › the opening animation › [redesign 17] the animation is on the page from the start for screen readers: the road list is in the page and the layer that draws is aria-hidden
+[106/208] [chromium] › e2e\redesign-road.spec.ts:400:3 › the opening animation › [redesign 18] [intro animation] a signed in learner sees the animation too, can skip it, and it ends on their current stop
+[107/208] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor
+[108/208] [chromium] › e2e\road-sign-overflow.spec.ts:130:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 375 px, text at 200 percent from the start: no sign stands past the screen edge in any frame, longest real name as the current sign
+[109/208] [chromium] › e2e\redesign-road.spec.ts:417:3 › the opening animation › [intro animation] it plays again for a returning learner after a refresh
+[110/208] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner part way through a stop
+[111/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] voice settings: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[112/208] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner with a session open
+[113/208] [chromium] › e2e\road-sign-overflow.spec.ts:116:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 375 px, text grown to 200 percent: no sign stands past the screen edge in any frame, longest real name as the upcoming sign
+[114/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] delete my account: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[115/208] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner with a review
+[116/208] [chromium] › e2e\redesign-road.spec.ts:436:5 › with reduced motion › [redesign 17] [redesign 18] [intro animation] no animation and no Skip, straight to the end state, for a visitor
+[117/208] [chromium] › e2e\redesign-road.spec.ts:436:5 › with reduced motion › [redesign 17] [redesign 18] [intro animation] no animation and no Skip, straight to the end state, for a signed in learner
+[118/208] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner who just finished a stop
+[119/208] [chromium] › e2e\road-sign-overflow.spec.ts:130:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 375 px, text at 200 percent from the start: no sign stands past the screen edge in any frame, longest real name as the upcoming sign
+[120/208] [chromium] › e2e\redesign-road.spec.ts:451:3 › with reduced motion › [redesign 12] [redesign 47] no marker pulse with reduced motion on
+[121/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] privacy notice: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[122/208] [chromium] › e2e\road-stops.spec.ts:161:3 › the clean road › [road-stops 2] nothing ready today: no Start and no card, only the one plain line
+[123/208] [chromium] › e2e\redesign-road.spec.ts:473:5 › small phones and large text › [redesign 20] at 375 x 667 the card never covers the current sign or the marker: day one
+[124/208] [chromium] › e2e\road-stops.spec.ts:174:3 › the clean road › [road-stops 2] a session that ended: the one line above Start
+[125/208] [chromium] › e2e\road-sign-overflow.spec.ts:116:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 375 px, text grown to 200 percent: no sign stands past the screen edge in any frame, longest real name as the done sign
+[126/208] [chromium] › e2e\road-stops.spec.ts:182:3 › the clean road › [road-stops 1] [road-stops 2] the road before and after: screenshots
+[127/208] [chromium] › e2e\redesign-pages.spec.ts:637:5 › every page at phone size › [redesign 46] [redesign 47] send feedback: one h1, no sideways scroll at 375 and at 320 with 200 percent text, controls at least 44 px, and axe finds nothing
+[128/208] [chromium] › e2e\redesign-road.spec.ts:473:5 › small phones and large text › [redesign 20] at 375 x 667 the card never covers the current sign or the marker: continue
+[129/208] [chromium] › e2e\road-sign-overflow.spec.ts:130:7 › road signs at 320 and 375 px with text at 200 percent › [redesign 20] [redesign 46] 375 px, text at 200 percent from the start: no sign stands past the screen edge in any frame, longest real name as the done sign
+[130/208] [chromium] › e2e\road-stops.spec.ts:199:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] after "Nice to meet you" the bubble shows only once the opening animation is over
+[131/208] [chromium] › e2e\redesign-road.spec.ts:473:5 › small phones and large text › [redesign 20] at 375 x 667 the card never covers the current sign or the marker: review
+[132/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] account, guest: the first text of the content starts below the landscape at 375 x 812, text 100%
+[133/208] [chromium] › e2e\redesign-road.spec.ts:473:5 › small phones and large text › [redesign 20] at 375 x 667 the card never covers the current sign or the marker: stop finished
+[134/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] account, guest: the first text of the content starts below the landscape at 375 x 667, text 100%
+[135/208] [chromium] › e2e\road-sign-overflow.spec.ts:152:3 › road signs at 320 and 375 px with text at 200 percent › [redesign 13] at 375 px and normal text every sign is a one line pill with its pole under it, and upcoming signs have no number
+[136/208] [chromium] › e2e\redesign-road.spec.ts:473:5 › small phones and large text › [redesign 20] at 375 x 667 the card never covers the current sign or the marker: done
+[137/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 320 px, text at 200 percent, longest name current: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[138/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] account, guest: the first text of the content starts below the landscape at 320 x 640, text 200%
+[139/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] day one at 375 x 667, text 100%: no two signs touch, none touches the top bar, the card scrolls inside
+[140/208] [chromium] › e2e\road-stops.spec.ts:225:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] Skip ends the animation and the bubble shows
+[141/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 320 px, text at 200 percent, longest name upcoming: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[142/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] account, email: the first text of the content starts below the landscape at 375 x 812, text 100%
+[143/208] [chromium] › e2e\road-stops.spec.ts:236:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a later road open in the same visit has no bubble
+[144/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 320 px, text at 200 percent, stop 3 current: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[145/208] [chromium] › e2e\road-stops.spec.ts:247:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a learner who does not meet Aleksi sees no bubble
+[146/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] account, email: the first text of the content starts below the landscape at 375 x 667, text 100%
+[147/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] day one at 320 x 640, text 200%: no two signs touch, none touches the top bar, the card scrolls inside
+[148/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 320 px, text at 200 percent, first stop: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[149/208] [chromium] › e2e\road-stops.spec.ts:254:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] once Start is pressed the bubble is gone, also back on the road
+[150/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] account, email: the first text of the content starts below the landscape at 320 x 640, text 200%
+[151/208] [chromium] › e2e\road-stops.spec.ts:270:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] a visitor’s Start opens stop 1: number, name, picture, the second person line and the guest note
+[152/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 375 px, text at 200 percent, longest name current: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[153/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] create your account: the first text of the content starts below the landscape at 375 x 812, text 100%
+[154/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] continue at 375 x 667, text 100%: no two signs touch, none touches the top bar, the card scrolls inside
+[155/208] [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note
+[156/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 375 px, text at 200 percent, longest name upcoming: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[157/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] create your account: the first text of the content starts below the landscape at 375 x 667, text 100%
+[158/208] [chromium] › e2e\road-stops.spec.ts:325:3 › Aleksi’s stop screen › [road-stops 6] a guest with an account sees no guest note either
+[159/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] continue at 320 x 640, text 200%: no two signs touch, none touches the top bar, the card scrolls inside
+[160/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 375 px, text at 200 percent, stop 3 current: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[161/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] create your account: the first text of the content starts below the landscape at 320 x 640, text 200%
+[162/208] [chromium] › e2e\road-stops.spec.ts:333:3 › Aleksi’s stop screen › [road-stops 4] the back button and the browser’s Back both return to the road, with focus on Start
+[163/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] review at 375 x 667, text 100%: no two signs touch, none touches the top bar, the card scrolls inside
+[164/208] [chromium] › e2e\road-sign-overflow.spec.ts:269:7 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 375 px, text at 200 percent, first stop: every sign is a round number pin clear of the sun, A1 and the fell labels, with its full name for screen readers
+[165/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] sign in: the first text of the content starts below the landscape at 375 x 812, text 100%
+[166/208] [chromium] › e2e\road-stops.spec.ts:350:3 › Aleksi’s stop screen › [road-stops 5] a visitor’s Continue makes the guest account, then opens the lesson
+[167/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] review at 320 x 640, text 200%: no two signs touch, none touches the top bar, the card scrolls inside
+[168/208] [chromium] › e2e\road-sign-overflow.spec.ts:308:5 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 320 px: when the text grows to 200 percent the signs become pins, still never past the screen edge
+[169/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] sign in: the first text of the content starts below the landscape at 375 x 667, text 100%
+[170/208] [chromium] › e2e\road-stops.spec.ts:362:3 › Aleksi’s stop screen › [road-stops 5] when Cloudflare asks for its check, Continue runs it and sends the token, as Start did
+[171/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] stop finished at 375 x 667, text 100%: no two signs touch, none touches the top bar, the card scrolls inside
+[172/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] sign in: the first text of the content starts below the landscape at 320 x 640, text 200%
+[173/208] [chromium] › e2e\road-stops.spec.ts:394:3 › Aleksi’s stop screen › [road-stops 5] a signed in learner’s Continue opens the lesson
+[174/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] stop finished at 320 x 640, text 200%: no two signs touch, none touches the top bar, the card scrolls inside
+[175/208] [chromium] › e2e\road-sign-overflow.spec.ts:308:5 › number pins when the text is too large for the drawn signs › [redesign 13] [redesign 46] 375 px: when the text grows to 200 percent the signs become pins, still never past the screen edge
+[176/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] voice settings: the first text of the content starts below the landscape at 375 x 812, text 100%
+[177/208] [chromium] › e2e\road-stops.spec.ts:403:3 › Aleksi’s stop screen › [road-stops 5] after a finished stop, Continue on the next stop’s screen opens the lesson
+[178/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] done at 375 x 667, text 100%: no two signs touch, none touches the top bar, the card scrolls inside
+[179/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] voice settings: the first text of the content starts below the landscape at 375 x 667, text 100%
+[180/208] [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: two lessons into stop 3
+[181/208] [chromium] › e2e\road-sign-overflow.spec.ts:327:5 › number pins when the text is too large for the drawn signs › [redesign 13] 320 px, normal text: the drawn signs are unchanged, names on one line and no number on upcoming signs
+[182/208] [chromium] › e2e\redesign-road.spec.ts:507:7 › small phones and large text › [redesign 20] [redesign 13] done at 320 x 640, text 200%: no two signs touch, none touches the top bar, the card scrolls inside
+[183/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] voice settings: the first text of the content starts below the landscape at 320 x 640, text 200%
+[184/208] [chromium] › e2e\road-sign-overflow.spec.ts:327:5 › number pins when the text is too large for the drawn signs › [redesign 13] 375 px, normal text: the drawn signs are unchanged, names on one line and no number on upcoming signs
+[185/208] [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: with a session open
+[186/208] [chromium] › e2e\redesign-road.spec.ts:573:3 › small phones and large text › [redesign 20] [redesign 46] at 320 px wide with text at 200 percent nothing scrolls sideways, and the full stop name is still read out
+[187/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] delete my account: the first text of the content starts below the landscape at 375 x 812, text 100%
+[188/208] [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: with a review due
+[189/208] [chromium] › e2e\redesign-road.spec.ts:592:3 › what the road asks for › [redesign 44] [intro-visit 1] a visitor’s road talks only to the app’s own address and stores nothing but the visit time
+[190/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] delete my account: the first text of the content starts below the landscape at 375 x 667, text 100%
+[191/208] [chromium] › e2e\redesign-road.spec.ts:619:5 › what the road asks for › [redesign 47] axe finds no WCAG A or AA problem on the road: day one
+[192/208] [chromium] › e2e\road-stops.spec.ts:441:3 › signing in from the road › [road-stops 8] a visitor reaches sign in from the person button
+[193/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] delete my account: the first text of the content starts below the landscape at 320 x 640, text 200%
+[194/208] [chromium] › e2e\road-stops.spec.ts:455:3 › the opening animation with pictures › [road-stops 1] [road-stops 3] the signs pop up one after another with their pictures, nearest first, then the view settles
+[195/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] privacy notice: the first text of the content starts below the landscape at 375 x 812, text 100%
+[196/208] [chromium] › e2e\road-stops.spec.ts:499:3 › reduced motion › [road-stops 9] the end state at once: no pop, no Skip, every picture and the bubble already there
+[197/208] [chromium] › e2e\redesign-road.spec.ts:619:5 › what the road asks for › [redesign 47] axe finds no WCAG A or AA problem on the road: continue
+[198/208] [chromium] › e2e\road-stops.spec.ts:536:5 › nothing overflows › [road-stops 10] at 375 x 812, text 100%: the road, the bubble and the stop screen stay inside the screen
+[199/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] privacy notice: the first text of the content starts below the landscape at 375 x 667, text 100%
+[200/208] [chromium] › e2e\road-stops.spec.ts:536:5 › nothing overflows › [road-stops 10] at 375 x 812, text 200%: the road, the bubble and the stop screen stay inside the screen
+[201/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] privacy notice: the first text of the content starts below the landscape at 320 x 640, text 200%
+[202/208] [chromium] › e2e\redesign-road.spec.ts:619:5 › what the road asks for › [redesign 47] axe finds no WCAG A or AA problem on the road: done for today
+[203/208] [chromium] › e2e\road-stops.spec.ts:593:3 › nothing overflows › [road-stops 10] at 320 px wide with text at 200 percent nothing scrolls sideways on the road or the stop screen
+[204/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] send feedback: the first text of the content starts below the landscape at 375 x 812, text 100%
+[205/208] [chromium] › e2e\redesign-road.spec.ts:619:5 › what the road asks for › [redesign 47] axe finds no WCAG A or AA problem on the road: stop finished
+[206/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] send feedback: the first text of the content starts below the landscape at 375 x 667, text 100%
+[207/208] [chromium] › e2e\redesign-road.spec.ts:619:5 › what the road asks for › [redesign 47] axe finds no WCAG A or AA problem on the road: review
+[208/208] [chromium] › e2e\redesign-pages.spec.ts:701:7 › every page at phone size › [redesign 4] [redesign 46] send feedback: the first text of the content starts below the landscape at 320 x 640, text 200%
+  208 passed (2.0m)

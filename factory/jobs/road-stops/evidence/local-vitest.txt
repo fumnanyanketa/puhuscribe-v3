@@ -1,0 +1,46 @@
+
+ RUN  v5.0.5 C:/Users/fumna/dev/puhuscribe-v3-public/.worktrees/road-stops
+
+ ❯ scripts/hooks/commit-tool.test.ts (13 tests | 2 failed) 17093ms
+   ❯ the secret advice appears only for a real finding (5)
+     × [tooling 9] a made-up key is refused with the advice, and its value is never printed 5161ms
+     × [tooling 13] a clean change passes with no advice 6511ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  scripts/hooks/commit-tool.test.ts > the secret advice appears only for a real finding > [tooling 9] a made-up key is refused with the advice, and its value is never printed
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ scripts/hooks/commit-tool.test.ts:121:26
+    119|   })
+    120|
+    121|   it.skipIf(!hasGitleaks)(
+       |                          ^
+    122|     '[tooling 9] a made-up key is refused with the advice, and its val…
+    123|     () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  scripts/hooks/commit-tool.test.ts > the secret advice appears only for a real finding > [tooling 13] a clean change passes with no advice
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ scripts/hooks/commit-tool.test.ts:132:26
+    130|   )
+    131|
+    132|   it.skipIf(!hasGitleaks)('[tooling 13] a clean change passes with no …
+       |                          ^
+    133|     const result = scan(repoWith("export const greeting = 'hei'\n"))
+    134|     expect(result.status).toBe(0)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 102 passed (103)
+      Tests  2 failed | 1376 passed | 2 skipped (1380)
+   Start at  19:22:33
+   Duration  67.36s (tests 79%, import 19%, transform 1%, worker 1%)
+
+    Isolate  103 workers spawned · ~493ms startup each (spawn + environment, per file)
+             at least ~6.76s faster with isolate: false — reuses workers across files instead of one per file
+
+vitest exit 1

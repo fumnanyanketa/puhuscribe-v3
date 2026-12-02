@@ -1,0 +1,10 @@
+Break 5: src/screens/RoadScreen.tsx
+  was: '        onContinue={() => {\n          go(plan.go)\n        }}'
+  now: '        onContinue={() => {\n          setProblem(null)\n        }}'
+  test: --grep "Continue makes the guest account, then opens the lesson"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:350:3 › Aleksi’s stop screen › [road-stops 5] a visitor’s Continue makes the guest account, then opens the lesson
+  1) [chromium] › e2e\road-stops.spec.ts:350:3 › Aleksi’s stop screen › [road-stops 5] a visitor’s Continue makes the guest account, then opens the lesson 
+    Error: page.waitForURL: Test timeout of 30000ms exceeded.
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:350:3 › Aleksi’s stop screen › [road-stops 5] a visitor’s Continue makes the guest account, then opens the lesson 

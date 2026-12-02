@@ -1,0 +1,66 @@
+Running 64 tests using 2 workers
+[1/64] [chromium] › e2e\road-stops.spec.ts:84:3 › the clean road › [road-stops 1] every sign on the day one road shows its own stop’s picture, loaded, just above its board
+[2/64] [webkit] › e2e\road-stops.spec.ts:84:3 › the clean road › [road-stops 1] every sign on the day one road shows its own stop’s picture, loaded, just above its board
+[3/64] [chromium] › e2e\road-stops.spec.ts:100:3 › the clean road › [road-stops 1] further along, every sign shows its own picture too
+[4/64] [webkit] › e2e\road-stops.spec.ts:100:3 › the clean road › [road-stops 1] further along, every sign shows its own picture too
+[5/64] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor
+[6/64] [webkit] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a visitor
+[7/64] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner part way through a stop
+[8/64] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner with a session open
+[9/64] [webkit] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner part way through a stop
+[10/64] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner with a review
+[11/64] [webkit] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner with a session open
+[12/64] [chromium] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner who just finished a stop
+[13/64] [webkit] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner with a review
+[14/64] [chromium] › e2e\road-stops.spec.ts:161:3 › the clean road › [road-stops 2] nothing ready today: no Start and no card, only the one plain line
+[15/64] [chromium] › e2e\road-stops.spec.ts:174:3 › the clean road › [road-stops 2] a session that ended: the one line above Start
+[16/64] [chromium] › e2e\road-stops.spec.ts:182:3 › the clean road › [road-stops 1] [road-stops 2] the road before and after: screenshots
+[17/64] [webkit] › e2e\road-stops.spec.ts:124:5 › the clean road › [road-stops 2] the road shows no card, only one Start: a learner who just finished a stop
+[18/64] [chromium] › e2e\road-stops.spec.ts:199:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] after "Nice to meet you" the bubble shows only once the opening animation is over
+[19/64] [webkit] › e2e\road-stops.spec.ts:161:3 › the clean road › [road-stops 2] nothing ready today: no Start and no card, only the one plain line
+[20/64] [webkit] › e2e\road-stops.spec.ts:174:3 › the clean road › [road-stops 2] a session that ended: the one line above Start
+[21/64] [webkit] › e2e\road-stops.spec.ts:182:3 › the clean road › [road-stops 1] [road-stops 2] the road before and after: screenshots
+[22/64] [chromium] › e2e\road-stops.spec.ts:225:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] Skip ends the animation and the bubble shows
+[23/64] [chromium] › e2e\road-stops.spec.ts:236:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a later road open in the same visit has no bubble
+[24/64] [webkit] › e2e\road-stops.spec.ts:199:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] after "Nice to meet you" the bubble shows only once the opening animation is over
+[25/64] [chromium] › e2e\road-stops.spec.ts:247:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a learner who does not meet Aleksi sees no bubble
+[26/64] [chromium] › e2e\road-stops.spec.ts:254:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] once Start is pressed the bubble is gone, also back on the road
+[27/64] [chromium] › e2e\road-stops.spec.ts:270:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] a visitor’s Start opens stop 1: number, name, picture, the second person line and the guest note
+[28/64] [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note
+[29/64] [webkit] › e2e\road-stops.spec.ts:225:5 › Aleksi’s bubble on the road › with the opening animation › [road-stops 3] Skip ends the animation and the bubble shows
+[30/64] [chromium] › e2e\road-stops.spec.ts:325:3 › Aleksi’s stop screen › [road-stops 6] a guest with an account sees no guest note either
+[31/64] [webkit] › e2e\road-stops.spec.ts:236:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a later road open in the same visit has no bubble
+[32/64] [chromium] › e2e\road-stops.spec.ts:333:3 › Aleksi’s stop screen › [road-stops 4] the back button and the browser’s Back both return to the road, with focus on Start
+[33/64] [chromium] › e2e\road-stops.spec.ts:350:3 › Aleksi’s stop screen › [road-stops 5] a visitor’s Continue makes the guest account, then opens the lesson
+[34/64] [webkit] › e2e\road-stops.spec.ts:247:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a learner who does not meet Aleksi sees no bubble
+[35/64] [chromium] › e2e\road-stops.spec.ts:362:3 › Aleksi’s stop screen › [road-stops 5] when Cloudflare asks for its check, Continue runs it and sends the token, as Start did
+[36/64] [webkit] › e2e\road-stops.spec.ts:254:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] once Start is pressed the bubble is gone, also back on the road
+[37/64] [chromium] › e2e\road-stops.spec.ts:394:3 › Aleksi’s stop screen › [road-stops 5] a signed in learner’s Continue opens the lesson
+[38/64] [webkit] › e2e\road-stops.spec.ts:270:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] a visitor’s Start opens stop 1: number, name, picture, the second person line and the guest note
+[39/64] [chromium] › e2e\road-stops.spec.ts:403:3 › Aleksi’s stop screen › [road-stops 5] after a finished stop, Continue on the next stop’s screen opens the lesson
+[40/64] [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: two lessons into stop 3
+[41/64] [webkit] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note
+[42/64] [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: with a session open
+[43/64] [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: with a review due
+[44/64] [webkit] › e2e\road-stops.spec.ts:325:3 › Aleksi’s stop screen › [road-stops 6] a guest with an account sees no guest note either
+[45/64] [chromium] › e2e\road-stops.spec.ts:441:3 › signing in from the road › [road-stops 8] a visitor reaches sign in from the person button
+[46/64] [webkit] › e2e\road-stops.spec.ts:333:3 › Aleksi’s stop screen › [road-stops 4] the back button and the browser’s Back both return to the road, with focus on Start
+[47/64] [chromium] › e2e\road-stops.spec.ts:455:3 › the opening animation with pictures › [road-stops 1] [road-stops 3] the signs pop up one after another with their pictures, nearest first, then the view settles
+[48/64] [webkit] › e2e\road-stops.spec.ts:350:3 › Aleksi’s stop screen › [road-stops 5] a visitor’s Continue makes the guest account, then opens the lesson
+[49/64] [webkit] › e2e\road-stops.spec.ts:362:3 › Aleksi’s stop screen › [road-stops 5] when Cloudflare asks for its check, Continue runs it and sends the token, as Start did
+[50/64] [chromium] › e2e\road-stops.spec.ts:503:3 › reduced motion › [road-stops 9] the end state at once: no pop, no Skip, every picture and the bubble already there
+[51/64] [webkit] › e2e\road-stops.spec.ts:394:3 › Aleksi’s stop screen › [road-stops 5] a signed in learner’s Continue opens the lesson
+[52/64] [chromium] › e2e\road-stops.spec.ts:554:5 › nothing overflows › [road-stops 10] at 375 x 812, text 100%: the road, the bubble and the stop screen stay inside the screen
+[53/64] [chromium] › e2e\road-stops.spec.ts:554:5 › nothing overflows › [road-stops 10] at 375 x 812, text 200%: the road, the bubble and the stop screen stay inside the screen
+[54/64] [webkit] › e2e\road-stops.spec.ts:403:3 › Aleksi’s stop screen › [road-stops 5] after a finished stop, Continue on the next stop’s screen opens the lesson
+[55/64] [chromium] › e2e\road-stops.spec.ts:611:3 › nothing overflows › [road-stops 10] at 320 px wide with text at 200 percent nothing scrolls sideways on the road or the stop screen
+[56/64] [webkit] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: two lessons into stop 3
+[57/64] [webkit] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: with a session open
+[58/64] [webkit] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: with a review due
+[59/64] [webkit] › e2e\road-stops.spec.ts:441:3 › signing in from the road › [road-stops 8] a visitor reaches sign in from the person button
+[60/64] [webkit] › e2e\road-stops.spec.ts:455:3 › the opening animation with pictures › [road-stops 1] [road-stops 3] the signs pop up one after another with their pictures, nearest first, then the view settles
+[61/64] [webkit] › e2e\road-stops.spec.ts:503:3 › reduced motion › [road-stops 9] the end state at once: no pop, no Skip, every picture and the bubble already there
+[62/64] [webkit] › e2e\road-stops.spec.ts:554:5 › nothing overflows › [road-stops 10] at 375 x 812, text 100%: the road, the bubble and the stop screen stay inside the screen
+[63/64] [webkit] › e2e\road-stops.spec.ts:554:5 › nothing overflows › [road-stops 10] at 375 x 812, text 200%: the road, the bubble and the stop screen stay inside the screen
+[64/64] [webkit] › e2e\road-stops.spec.ts:611:3 › nothing overflows › [road-stops 10] at 320 px wide with text at 200 percent nothing scrolls sideways on the road or the stop screen
+  64 passed (1.3m)

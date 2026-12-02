@@ -1,0 +1,18 @@
+Break 6: src/road/StopScreen.tsx
+  was: '        {visitor && ('
+  now: '        {(visitor || stop.number > 0) && ('
+  test: --grep "no guest note"
+
+[1/2] [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note
+  1) [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note 
+    Error: expect(locator).toHaveCount(expected) failed
+    Expected: 0
+    Received: 1
+[2/2] [chromium] › e2e\road-stops.spec.ts:325:3 › Aleksi’s stop screen › [road-stops 6] a guest with an account sees no guest note either
+  2) [chromium] › e2e\road-stops.spec.ts:325:3 › Aleksi’s stop screen › [road-stops 6] a guest with an account sees no guest note either 
+    Error: expect(locator).toHaveCount(expected) failed
+    Expected: 0
+    Received: 1
+  2 failed
+    [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note 
+    [chromium] › e2e\road-stops.spec.ts:325:3 › Aleksi’s stop screen › [road-stops 6] a guest with an account sees no guest note either 

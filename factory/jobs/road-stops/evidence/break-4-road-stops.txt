@@ -1,0 +1,12 @@
+Break 4: src/road/StopScreen.tsx
+  was: 'const learn = learnLine(stop.number)'
+  now: 'const learn = learnLine(stop.number + 1)'
+  test: --grep "stop 25 for a signed in learner"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note
+  1) [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note 
+    Error: expect(locator).toBeVisible() failed
+    Expected: visible
+    Error: element(s) not found
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:305:3 › Aleksi’s stop screen › [road-stops 4] [road-stops 6] stop 25 for a signed in learner: its own picture and line, and no guest note 

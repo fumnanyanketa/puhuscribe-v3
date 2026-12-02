@@ -1,0 +1,10 @@
+Break 7: src/road/start-plan.ts
+  was: "return stop.lessonsDone > 0 ? { kind: 'straight', go }"
+  now: "return stop.lessonsDone > 99 ? { kind: 'straight', go }"
+  test: --grep "part way through a stop, Start goes straight to the lesson: two lessons"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: two lessons into stop 3
+  1) [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: two lessons into stop 3 
+    Error: page.waitForURL: Test timeout of 30000ms exceeded.
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:426:5 › Aleksi’s stop screen › [road-stops 7] part way through a stop, Start goes straight to the lesson: two lessons into stop 3 

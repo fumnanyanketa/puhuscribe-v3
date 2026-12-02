@@ -1,0 +1,12 @@
+Break 10: src/road/RoadStart.module.css
+  was: '  min-width: 10rem;'
+  now: '  min-width: 26rem;'
+  test: --grep "at 375 x 812, text 100%"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:536:5 › nothing overflows › [road-stops 10] at 375 x 812, text 100%: the road, the bubble and the stop screen stay inside the screen
+  1) [chromium] › e2e\road-stops.spec.ts:536:5 › nothing overflows › [road-stops 10] at 375 x 812, text 100%: the road, the bubble and the stop screen stay inside the screen 
+    Error: expect(received).toEqual(expected) // deep equality
+    - Expected  - 1
+    + Received  + 6
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:536:5 › nothing overflows › [road-stops 10] at 375 x 812, text 100%: the road, the bubble and the stop screen stay inside the screen 

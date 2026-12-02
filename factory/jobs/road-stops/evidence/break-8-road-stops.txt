@@ -1,0 +1,10 @@
+Break 8: src/road/RoadTop.tsx
+  was: 'href={PATHS.account}'
+  now: 'href={PATHS.privacy}'
+  test: --grep "a visitor reaches sign in from the person button"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:441:3 › signing in from the road › [road-stops 8] a visitor reaches sign in from the person button
+  1) [chromium] › e2e\road-stops.spec.ts:441:3 › signing in from the road › [road-stops 8] a visitor reaches sign in from the person button 
+    Error: page.waitForURL: Test timeout of 30000ms exceeded.
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:441:3 › signing in from the road › [road-stops 8] a visitor reaches sign in from the person button 

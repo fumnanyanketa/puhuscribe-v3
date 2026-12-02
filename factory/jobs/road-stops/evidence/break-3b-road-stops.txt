@@ -1,0 +1,12 @@
+Break 3b: src/screens/RoadScreen.tsx
+  was: 'bubble={justMet && !bubbleGone && plan.kind'
+  now: 'bubble={!bubbleGone && plan.kind'
+  test: --grep "a learner who does not meet Aleksi sees no bubble"
+
+[1/1] [chromium] › e2e\road-stops.spec.ts:247:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a learner who does not meet Aleksi sees no bubble
+  1) [chromium] › e2e\road-stops.spec.ts:247:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a learner who does not meet Aleksi sees no bubble 
+    Error: expect(locator).toHaveCount(expected) failed
+    Expected: 0
+    Received: 1
+  1 failed
+    [chromium] › e2e\road-stops.spec.ts:247:5 › Aleksi’s bubble on the road › without the animation › [road-stops 3] a learner who does not meet Aleksi sees no bubble 
